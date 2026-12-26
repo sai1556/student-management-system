@@ -1,0 +1,12 @@
+<h2>Dashboard</h2>
+<p>Total students: {{ total }}</p>
+
+<h3>Students by Course</h3>
+<p *ngIf="total === 0">No students yet.</p>
+<div class="row" *ngFor="let c of courseStats">
+  <span class="label">{{ c.name }}</span>
+  <div class="track">
+    <div class="bar" [style.width.%]="c.percent"></div>
+  </div>
+  <span>{{ c.count }} ({{ c.percent }}%)</span>
+</div>

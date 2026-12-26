@@ -1,0 +1,4 @@
+.row { display: flex; align-items: center; gap: 10px; margin: 10px 0; }
+.label { width: 100px; font-weight: bold; }
+.track { flex: 1; height: 22px; background: #fff8e7; border-radius: 4px; }
+.bar { height: 100%; background: #2e6b3a; border-radius: 4px; }
